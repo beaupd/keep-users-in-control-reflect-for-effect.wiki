@@ -1,7 +1,7 @@
 ## Database & api:
 Voor de database hebben we een structuur bedacht.
-```json
-
+```javascript
+GEBRUIKER
 email: string
 vragenlijsten: [
 {
