@@ -5,17 +5,17 @@ GEBRUIKER {
 email: string,
 vragenlijsten: [
   {
-    vragenlijst: foreign key(vragenlijst id)
+    vragenlijst: foreign key(vragenlijst id),
     metingen: [
       {
-        meting: string
-        status: string
+        meting: string,
+        status: string,
         antwoorden: [
           {
-            competentie: naam
+            competentie: naam,
             vragen: [
               {
-                vraag: string
+                vraag: string,
                 subvraag: number
               }
             ]
