@@ -1,6 +1,6 @@
 ## Database & api:
 Voor de database hebben we een structuur bedacht.
-`json
+```json
 GEBRUIKER
 email: string
 vragenlijsten: [
@@ -25,4 +25,4 @@ subvraag: number
 ]
 }
 ]
-`
+```
